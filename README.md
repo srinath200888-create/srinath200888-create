@@ -1,42 +1,70 @@
-# Srinath Ramesh
+<div align="center">
 
-**Software Developer · AI Systems · 3D & Full-Stack Builder**  
-Chennai, India · B.E. CSE (2025–2029)
+<img src="./assets/hero-banner.svg" alt="Srinath Ramesh — AI Agent Systems, 3D Digital Twins & Full-Stack Builder" width="100%" />
 
-I build AI agent harnesses, browser-based 3D digital twins, and full-stack web apps with TypeScript, React/Next.js, Three.js, and Python/FastAPI. Open to paid startup engineering internships and open-source collaboration.
+<br/><br/>
+
+<img src="./assets/stats-card.svg" alt="Live GitHub Telemetry & Language Distribution" width="100%" />
+
+<br/><br/>
+
+<a href="mailto:srinath200888@gmail.com">
+  <img src="https://img.shields.io/badge/Email-srinath200888%40gmail.com-10B981?style=flat-square&logo=gmail&logoColor=white&labelColor=0B111E" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/srinath-ramesh-b299a4412">
+  <img src="https://img.shields.io/badge/LinkedIn-Srinath_Ramesh-22D3EE?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B111E" alt="LinkedIn" />
+</a>
+<a href="https://github.com/vibrantlabsai/ragas/pull/3188">
+  <img src="https://img.shields.io/badge/Open_Source-Ragas_PR_%233188-34D399?style=flat-square&logo=github&logoColor=white&labelColor=0B111E" alt="Ragas PR #3188" />
+</a>
+
+</div>
 
 ---
 
-## Featured Projects
+### Featured Builds
 
-| Project | What It Is | Stack |
+| Project | Summary | Stack |
 | :--- | :--- | :--- |
-| [**VANTAGE-CNC**](https://github.com/srinath200888-create/VANTAGE-CNC-) | Browser-based 3D CNC machining center digital twin with 20 modeled mechanical assemblies, live kinematic animation, correlated physics telemetry simulation, and ISO 10816 OEE/health analytics. | React, TypeScript, Three.js, Tailwind CSS |
-| [**Cipher**](https://github.com/srinath200888-create/Cipher) | Terminal-native, provider-agnostic AI coding agent harness forked from OpenCode with scoped execution modes (`build`, `plan`, `general`) and configurable sub-agents. | TypeScript, Bun, Multi-Agent Systems |
-| [**JalRakshak (`sih-whoisthat`)**](https://github.com/srinath200888-create/sih-whoisthat) | Offline-first urban flood nowcasting PWA (SIH26085) coupling radar rainfall nowcasts with a client-side kinematic-wave hydraulic solver, 180-minute MapLibre GL playback, and A* routing. | Next.js, TypeScript, MapLibre GL, Dexie.js, PWA |
-| [**QR Code API**](https://github.com/srinath200888-create/qr-api) | Developer-facing FastAPI REST service for customizable SVG/PNG QR code generation with embedded logos, bulk support, and OpenAPI/Swagger docs. | Python, FastAPI, OpenAPI |
-| [**ZeroScroll**](https://github.com/srinath200888-create/Zero-Scrollv2) | Manifest V3 Chrome extension that strips YouTube's algorithmic homepage feed, Shorts, and endscreen bait at `document_start` for intentional viewing. | JavaScript, Chrome Extension APIs (MV3) |
-| [**Play Store Analytics Dashboard**](https://github.com/srinath200888-create/advanced-playstore-analytics-dashboard) | Interactive analytics dashboard with dynamic filtering, category breakdowns, and Plotly visualizations. | Python / HTML, Plotly |
+| [**`VANTAGE-CNC`**](https://github.com/srinath200888-create/VANTAGE-CNC-) | Browser-based 3D CNC machining center digital twin with 20 modeled assemblies, kinematic animation, exploded view, physics telemetry simulator, and ISO 10816 OEE/health analytics. | `React` `TypeScript` `Three.js` `Tailwind` |
+| [**`Cipher`**](https://github.com/srinath200888-create/Cipher) | Terminal-native, provider-agnostic AI coding agent harness forked from OpenCode with scoped execution modes (`build`, `plan`, `general`) and configurable sub-agents. | `TypeScript` `Bun` `Multi-Agent` |
+| [**`JalRakshak`**](https://github.com/srinath200888-create/sih-whoisthat) | Offline-first urban flood nowcasting PWA (SIH26085) coupling radar rainfall with a client-side kinematic-wave hydraulic solver, 180-min MapLibre GL playback, and A* routing. | `Next.js` `TypeScript` `MapLibre GL` `Dexie.js` |
+| [**`QR Code API`**](https://github.com/srinath200888-create/qr-api) | Developer-facing FastAPI REST service for custom SVG/PNG QR codes with embedded logos, bulk generation, and OpenAPI/Swagger documentation. | `Python` `FastAPI` `OpenAPI` |
+| [**`ZeroScroll`**](https://github.com/srinath200888-create/Zero-Scrollv2) | Manifest V3 Chrome extension stripping YouTube's algorithmic homepage feed, Shorts, and endscreen bait at `document_start`. | `JavaScript` `Chrome MV3` |
+| [**`Play Store Analytics`**](https://github.com/srinath200888-create/advanced-playstore-analytics-dashboard) | Interactive Play Store analytics dashboard with dynamic filtering, category breakdowns, and Plotly visualizations. | `Plotly` `Analytics` `HTML` |
 
 ---
 
-## Open Source
+### Open Source Contributions
 
-- **[`vibrantlabsai/ragas#3188`](https://github.com/vibrantlabsai/ragas/pull/3188)** — Fixed CLI metrics gate comparison to distinguish unmeasured/missing scores (`NOT_MEASURED`) from measured `0.0` values (`#3176`), with regression tests in `tests/unit/test_cli.py`.
-
----
-
-## Tech Stack
-
-- **Languages:** Python, TypeScript, JavaScript, HTML5, CSS3
-- **Frontend & 3D:** React, Next.js, Three.js, Tailwind CSS, MapLibre GL, Zustand, PWAs
-- **Backend & APIs:** FastAPI, Node.js, Bun, REST APIs, OpenAPI/Swagger, Chrome Extensions (MV3)
-- **AI & Tooling:** LLM APIs, Multi-Agent Orchestration, Prompt/Context Engineering, RAG, MCP
-- **Data & Client-Side:** IndexedDB (Dexie.js), Service Workers, Plotly, Pandas, Git & GitHub
+- **[`vibrantlabsai/ragas#3188`](https://github.com/vibrantlabsai/ragas/pull/3188)** — Added a `NOT_MEASURED` sentinel across CLI experiment comparison and table rendering so unmeasured/missing scores are never collapsed to `0.0` (`#3176`), with unit tests in `tests/unit/test_cli.py`.
 
 ---
 
-## Connect
+### Contribution Activity
 
-- **Email:** [srinath200888@gmail.com](mailto:srinath200888@gmail.com)
-- **LinkedIn:** [linkedin.com/in/srinath-ramesh-b299a4412](https://www.linkedin.com/in/srinath-ramesh-b299a4412)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srinath200888-create/srinath200888-create/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/srinath200888-create/srinath200888-create/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/srinath200888-create/srinath200888-create/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
+### Core Stack
+
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Bun](https://img.shields.io/badge/Bun-0B111E?style=flat-square&logo=bun&logoColor=white)
+
+</div>

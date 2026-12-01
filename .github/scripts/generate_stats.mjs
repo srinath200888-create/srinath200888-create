@@ -17,7 +17,7 @@ const query = `
         nodes {
           name
           stargazerCount
-          languages(first: 8, orderBy: {field: SIZE, direction: DESC}) {
+          languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
             edges {
               size
               node {
@@ -81,25 +81,44 @@ function buildSvg(user) {
   const totalCommits = user.contributionsCollection?.totalCommitContributions ?? 0;
   const totalPRs = user.pullRequests?.totalCount ?? user.contributionsCollection?.totalPullRequestContributions ?? 0;
 
+  const nonCodeLanguages = new Set([
+    "MDX",
+    "HTML",
+    "CSS",
+    "SCSS",
+    "Less",
+    "Dockerfile",
+    "Batchfile",
+    "Makefile",
+  ]);
   const langMap = new Map();
   for (const repo of repos) {
-    for (const edge of repo.languages?.edges || []) {
+    const codeEdges = (repo.languages?.edges || []).filter(
+      (edge) => !nonCodeLanguages.has(edge.node.name)
+    );
+    const repoTotal = codeEdges.reduce((acc, edge) => acc + edge.size, 0);
+    if (!repoTotal) continue;
+
+    for (const edge of codeEdges) {
       const name = edge.node.name;
-      const prev = langMap.get(name) || { size: 0, color: edge.node.color || "#38BDF8" };
-      prev.size += edge.size;
+      const prev = langMap.get(name) || {
+        weight: 0,
+        color: edge.node.color || "#38BDF8",
+      };
+      prev.weight += edge.size / repoTotal;
       langMap.set(name, prev);
     }
   }
 
   const sortedLangs = [...langMap.entries()]
     .map(([name, info]) => ({ name, ...info }))
-    .sort((a, b) => b.size - a.size);
+    .sort((a, b) => b.weight - a.weight);
 
-  const totalBytes = sortedLangs.reduce((acc, l) => acc + l.size, 0) || 1;
+  const totalWeight = sortedLangs.reduce((acc, l) => acc + l.weight, 0) || 1;
   const topLangs = sortedLangs.slice(0, 5).map((l) => ({
     ...l,
-    pct: ((l.size / totalBytes) * 100).toFixed(1),
-    ratio: l.size / totalBytes,
+    pct: ((l.weight / totalWeight) * 100).toFixed(1),
+    ratio: l.weight / totalWeight,
   }));
 
   const statsRows = [
@@ -168,8 +187,8 @@ function buildSvg(user) {
   <line x1="440" y1="24" x2="440" y2="212" stroke="#1E293B" stroke-width="1"/>
 
   <!-- Right panel header -->
-  <text x="476" y="38" fill="#22D3EE" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">LANGUAGE DISTRIBUTION</text>
-  <text x="846" y="38" text-anchor="end" fill="#475569" font-size="11" class="mono">owned public repos</text>
+  <text x="476" y="38" fill="#22D3EE" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">PROGRAMMING LANGUAGES</text>
+  <text x="846" y="38" text-anchor="end" fill="#475569" font-size="11" class="mono">per-repo avg (public)</text>
   <line x1="476" y1="49" x2="846" y2="49" stroke="#1E293B" stroke-width="1"/>
   ${langRowsSvg}
 </svg>

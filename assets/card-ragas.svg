@@ -1,0 +1,22 @@
+<svg width="900" height="84" viewBox="0 0 900 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open Source Contribution - vibrantlabsai/ragas PR 3188">
+  <defs>
+    <linearGradient id="ossBg" x1="0" y1="0" x2="900" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14120F"/>
+      <stop offset="100%" stop-color="#1D1913"/>
+    </linearGradient>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", Times, serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="82" rx="10" fill="url(#ossBg)" stroke="#9A7838" stroke-opacity="0.75" stroke-width="1.2"/>
+  <rect x="18" y="16" width="52" height="52" rx="4" fill="#EAD4A4" stroke="#6E521C" stroke-width="1.2"/>
+  <text x="23" y="28" fill="#181511" font-size="8.5" font-weight="700" class="mono">PR</text>
+  <text x="44" y="53" text-anchor="middle" fill="#181511" font-size="21" font-weight="700" class="serif">Rg</text>
+
+  <text x="86" y="34" fill="#F6DFAB" font-size="16" font-weight="700" class="serif">vibrantlabsai/ragas #3188  ·  CLI Metrics Sentinel Fix</text>
+  <text x="86" y="57" fill="#D6C7A9" font-size="12.5" class="sans">Distinguished unmeasured/missing scores (NOT_MEASURED) from 0.0 in baseline gates (#3176) + regression tests.</text>
+  <rect x="752" y="27" width="128" height="28" rx="4" fill="#8C1D18"/>
+  <text x="816" y="45" text-anchor="middle" fill="#FDE68A" font-size="11" font-weight="700" class="mono">VIEW PR #3188 →</text>
+</svg>

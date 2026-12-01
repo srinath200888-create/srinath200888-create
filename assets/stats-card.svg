@@ -1,88 +1,94 @@
-<svg width="900" height="236" viewBox="0 0 900 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Srinath Ramesh Live GitHub Telemetry">
+<svg width="900" height="244" viewBox="0 0 900 244" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Srinath Ramesh Live GitHub Telemetry">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="236" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#080D16"/>
-      <stop offset="100%" stop-color="#0B1322"/>
-    </linearGradient>
-    <linearGradient id="cardStroke" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.3"/>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11100E"/>
+      <stop offset="100%" stop-color="#191612"/>
     </linearGradient>
     <style>
+      .serif { font-family: Georgia, "Times New Roman", Times, serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="234" rx="14" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="1.3"/>
+  <rect x="1" y="1" width="898" height="242" rx="12" fill="url(#cardBg)" stroke="#9A7838" stroke-opacity="0.7" stroke-width="1.3"/>
 
   <!-- Left panel header -->
-  <text x="32" y="38" fill="#10B981" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">LIVE GITHUB TELEMETRY</text>
-  <text x="404" y="38" text-anchor="end" fill="#475569" font-size="11" class="mono">updated 2026-12-01</text>
-  <line x1="32" y1="49" x2="404" y2="49" stroke="#1E293B" stroke-width="1"/>
+  <text x="32" y="38" fill="#EAB308" font-size="11.5" font-weight="700" letter-spacing="1" class="mono">[FIG.01] ARCHIVE TELEMETRY</text>
+  <text x="404" y="38" text-anchor="end" fill="#78716C" font-size="10.5" class="mono">updated 2026-12-01</text>
+  <line x1="32" y1="49" x2="404" y2="49" stroke="#3A3429" stroke-width="1"/>
   
-    <g transform="translate(32, 84)">
-      <circle cx="5" cy="-4" r="3.5" fill="#10B981"/>
-      <text x="18" y="0" fill="#94A3B8" font-size="13" class="sans">Commits (Last 12 Mo)</text>
-      <text x="372" y="0" text-anchor="end" fill="#F8FAFC" font-size="14" font-weight="700" class="mono">3,518</text>
-      <line x1="0" y1="11" x2="372" y2="11" stroke="#1E293B" stroke-opacity="0.55" stroke-width="1"/>
+    <g transform="translate(32, 88)">
+      <rect x="0" y="-8" width="7" height="7" rx="1" fill="#EAB308"/>
+      <text x="18" y="0" fill="#D6C7A9" font-size="13" class="sans">Commits (Last 12 Mo)</text>
+      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">3,518</text>
+      <line x1="0" y1="12" x2="372" y2="12" stroke="#2D271E" stroke-width="1"/>
     </g>
-    <g transform="translate(32, 118)">
-      <circle cx="5" cy="-4" r="3.5" fill="#22D3EE"/>
-      <text x="18" y="0" fill="#94A3B8" font-size="13" class="sans">Public Repositories</text>
-      <text x="372" y="0" text-anchor="end" fill="#F8FAFC" font-size="14" font-weight="700" class="mono">18</text>
-      <line x1="0" y1="11" x2="372" y2="11" stroke="#1E293B" stroke-opacity="0.55" stroke-width="1"/>
+    <g transform="translate(32, 123)">
+      <rect x="0" y="-8" width="7" height="7" rx="1" fill="#EAD4A4"/>
+      <text x="18" y="0" fill="#D6C7A9" font-size="13" class="sans">Public Repositories</text>
+      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">18</text>
+      <line x1="0" y1="12" x2="372" y2="12" stroke="#2D271E" stroke-width="1"/>
     </g>
-    <g transform="translate(32, 152)">
-      <circle cx="5" cy="-4" r="3.5" fill="#FBBF24"/>
-      <text x="18" y="0" fill="#94A3B8" font-size="13" class="sans">Stars Earned</text>
-      <text x="372" y="0" text-anchor="end" fill="#F8FAFC" font-size="14" font-weight="700" class="mono">10</text>
-      <line x1="0" y1="11" x2="372" y2="11" stroke="#1E293B" stroke-opacity="0.55" stroke-width="1"/>
+    <g transform="translate(32, 158)">
+      <rect x="0" y="-8" width="7" height="7" rx="1" fill="#F59E0B"/>
+      <text x="18" y="0" fill="#D6C7A9" font-size="13" class="sans">Stars Earned</text>
+      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">10</text>
+      <line x1="0" y1="12" x2="372" y2="12" stroke="#2D271E" stroke-width="1"/>
     </g>
-    <g transform="translate(32, 186)">
-      <circle cx="5" cy="-4" r="3.5" fill="#A78BFA"/>
-      <text x="18" y="0" fill="#94A3B8" font-size="13" class="sans">Pull Requests</text>
-      <text x="372" y="0" text-anchor="end" fill="#F8FAFC" font-size="14" font-weight="700" class="mono">1</text>
-      <line x1="0" y1="11" x2="372" y2="11" stroke="#1E293B" stroke-opacity="0.55" stroke-width="1"/>
+    <g transform="translate(32, 193)">
+      <rect x="0" y="-8" width="7" height="7" rx="1" fill="#DC2626"/>
+      <text x="18" y="0" fill="#D6C7A9" font-size="13" class="sans">Pull Requests</text>
+      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">2</text>
+      <line x1="0" y1="12" x2="372" y2="12" stroke="#2D271E" stroke-width="1"/>
     </g>
 
   <!-- Vertical divider -->
-  <line x1="440" y1="24" x2="440" y2="212" stroke="#1E293B" stroke-width="1"/>
+  <line x1="440" y1="24" x2="440" y2="220" stroke="#3A3429" stroke-width="1"/>
 
   <!-- Right panel header -->
-  <text x="476" y="38" fill="#22D3EE" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">PROGRAMMING LANGUAGES</text>
-  <text x="846" y="38" text-anchor="end" fill="#475569" font-size="11" class="mono">per-repo avg (public)</text>
-  <line x1="476" y1="49" x2="846" y2="49" stroke="#1E293B" stroke-width="1"/>
+  <text x="476" y="38" fill="#EAD4A4" font-size="11.5" font-weight="700" letter-spacing="1" class="mono">PERIODIC CODE MIX</text>
+  <text x="846" y="38" text-anchor="end" fill="#78716C" font-size="10.5" class="mono">per-repo avg (public)</text>
+  <line x1="476" y1="49" x2="846" y2="49" stroke="#3A3429" stroke-width="1"/>
   
     <g transform="translate(476, 78)">
-      <text x="0" y="0" fill="#E2E8F0" font-size="12.5" font-weight="600" class="sans">TypeScript</text>
-      <text x="370" y="0" text-anchor="end" fill="#94A3B8" font-size="12" class="mono">47.7%</text>
-      <rect x="0" y="7" width="370" height="7" rx="3.5" fill="#131C2E"/>
-      <rect x="0" y="7" width="177" height="7" rx="3.5" fill="#3178c6"/>
+      <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
+      <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Ts</text>
+      <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">TypeScript</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">47.7%</text>
+      <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
+      <rect x="34" y="6" width="157" height="6" rx="3" fill="#EAD4A4"/>
     </g>
-    <g transform="translate(476, 108)">
-      <text x="0" y="0" fill="#E2E8F0" font-size="12.5" font-weight="600" class="sans">JavaScript</text>
-      <text x="370" y="0" text-anchor="end" fill="#94A3B8" font-size="12" class="mono">33.6%</text>
-      <rect x="0" y="7" width="370" height="7" rx="3.5" fill="#131C2E"/>
-      <rect x="0" y="7" width="124" height="7" rx="3.5" fill="#f1e05a"/>
+    <g transform="translate(476, 109)">
+      <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
+      <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Js</text>
+      <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">JavaScript</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">33.6%</text>
+      <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
+      <rect x="34" y="6" width="111" height="6" rx="3" fill="#EAB308"/>
     </g>
-    <g transform="translate(476, 138)">
-      <text x="0" y="0" fill="#E2E8F0" font-size="12.5" font-weight="600" class="sans">Python</text>
-      <text x="370" y="0" text-anchor="end" fill="#94A3B8" font-size="12" class="mono">11.3%</text>
-      <rect x="0" y="7" width="370" height="7" rx="3.5" fill="#131C2E"/>
-      <rect x="0" y="7" width="42" height="7" rx="3.5" fill="#3572A5"/>
+    <g transform="translate(476, 140)">
+      <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
+      <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Py</text>
+      <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">Python</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">11.3%</text>
+      <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
+      <rect x="34" y="6" width="37" height="6" rx="3" fill="#D97706"/>
     </g>
-    <g transform="translate(476, 168)">
-      <text x="0" y="0" fill="#E2E8F0" font-size="12.5" font-weight="600" class="sans">PowerShell</text>
-      <text x="370" y="0" text-anchor="end" fill="#94A3B8" font-size="12" class="mono">4.9%</text>
-      <rect x="0" y="7" width="370" height="7" rx="3.5" fill="#131C2E"/>
-      <rect x="0" y="7" width="18" height="7" rx="3.5" fill="#012456"/>
+    <g transform="translate(476, 171)">
+      <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
+      <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Ps</text>
+      <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">PowerShell</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">4.9%</text>
+      <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
+      <rect x="34" y="6" width="16" height="6" rx="3" fill="#B91C1C"/>
     </g>
-    <g transform="translate(476, 198)">
-      <text x="0" y="0" fill="#E2E8F0" font-size="12.5" font-weight="600" class="sans">Shell</text>
-      <text x="370" y="0" text-anchor="end" fill="#94A3B8" font-size="12" class="mono">2.3%</text>
-      <rect x="0" y="7" width="370" height="7" rx="3.5" fill="#131C2E"/>
-      <rect x="0" y="7" width="9" height="7" rx="3.5" fill="#89e051"/>
+    <g transform="translate(476, 202)">
+      <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
+      <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Sh</text>
+      <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">Shell</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">2.3%</text>
+      <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
+      <rect x="34" y="6" width="8" height="6" rx="3" fill="#A89B82"/>
     </g>
 </svg>

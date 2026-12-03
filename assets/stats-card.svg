@@ -15,25 +15,25 @@
 
   <!-- Left panel header -->
   <text x="32" y="38" fill="#EAB308" font-size="11.5" font-weight="700" letter-spacing="1" class="mono">[FIG.01] ARCHIVE TELEMETRY</text>
-  <text x="404" y="38" text-anchor="end" fill="#78716C" font-size="10.5" class="mono">updated 2026-12-02</text>
+  <text x="404" y="38" text-anchor="end" fill="#78716C" font-size="10.5" class="mono">updated 2026-12-03</text>
   <line x1="32" y1="49" x2="404" y2="49" stroke="#3A3429" stroke-width="1"/>
   
     <g transform="translate(32, 88)">
       <rect x="0" y="-8" width="7" height="7" rx="1" fill="#EAB308"/>
       <text x="18" y="0" fill="#D6C7A9" font-size="13" class="sans">Commits (Last 12 Mo)</text>
-      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">3,519</text>
+      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">3,520</text>
       <line x1="0" y1="12" x2="372" y2="12" stroke="#2D271E" stroke-width="1"/>
     </g>
     <g transform="translate(32, 123)">
       <rect x="0" y="-8" width="7" height="7" rx="1" fill="#EAD4A4"/>
       <text x="18" y="0" fill="#D6C7A9" font-size="13" class="sans">Public Repositories</text>
-      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">18</text>
+      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">19</text>
       <line x1="0" y1="12" x2="372" y2="12" stroke="#2D271E" stroke-width="1"/>
     </g>
     <g transform="translate(32, 158)">
       <rect x="0" y="-8" width="7" height="7" rx="1" fill="#F59E0B"/>
       <text x="18" y="0" fill="#D6C7A9" font-size="13" class="sans">Stars Earned</text>
-      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">10</text>
+      <text x="372" y="0" text-anchor="end" fill="#F6DFAB" font-size="15" font-weight="700" class="mono">11</text>
       <line x1="0" y1="12" x2="372" y2="12" stroke="#2D271E" stroke-width="1"/>
     </g>
     <g transform="translate(32, 193)">
@@ -55,39 +55,39 @@
       <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
       <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Ts</text>
       <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">TypeScript</text>
-      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">47.7%</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">44.5%</text>
       <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
-      <rect x="34" y="6" width="157" height="6" rx="3" fill="#EAD4A4"/>
+      <rect x="34" y="6" width="147" height="6" rx="3" fill="#EAD4A4"/>
     </g>
     <g transform="translate(476, 109)">
       <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
       <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Js</text>
       <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">JavaScript</text>
-      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">33.6%</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">33.8%</text>
       <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
-      <rect x="34" y="6" width="111" height="6" rx="3" fill="#EAB308"/>
+      <rect x="34" y="6" width="112" height="6" rx="3" fill="#EAB308"/>
     </g>
     <g transform="translate(476, 140)">
       <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
       <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Py</text>
       <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">Python</text>
-      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">11.3%</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">14.7%</text>
       <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
-      <rect x="34" y="6" width="37" height="6" rx="3" fill="#D97706"/>
+      <rect x="34" y="6" width="48" height="6" rx="3" fill="#D97706"/>
     </g>
     <g transform="translate(476, 171)">
       <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
       <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Ps</text>
       <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">PowerShell</text>
-      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">4.9%</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">4.5%</text>
       <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
-      <rect x="34" y="6" width="16" height="6" rx="3" fill="#B91C1C"/>
+      <rect x="34" y="6" width="15" height="6" rx="3" fill="#B91C1C"/>
     </g>
     <g transform="translate(476, 202)">
       <rect x="0" y="-11" width="24" height="22" rx="3" fill="#EAD4A4" stroke="#6E521C" stroke-width="0.9"/>
       <text x="12" y="4" text-anchor="middle" fill="#181511" font-size="11" font-weight="700" class="serif">Sh</text>
       <text x="34" y="0" fill="#F3EAD3" font-size="12.5" font-weight="600" class="sans">Shell</text>
-      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">2.3%</text>
+      <text x="370" y="0" text-anchor="end" fill="#C9A45C" font-size="12" class="mono">2.2%</text>
       <rect x="34" y="6" width="330" height="6" rx="3" fill="#211D16"/>
       <rect x="34" y="6" width="8" height="6" rx="3" fill="#A89B82"/>
     </g>
